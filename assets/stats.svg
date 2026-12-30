@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ju1-js' GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 75, Total Commits  : 10298, Total PRs: 94, Total PRs Merged: 60, Total Issues: 19, Contributed to (last year): 4</desc>
+        <desc id="descId">Total Stars Earned: 75, Total Commits  : 10299, Total PRs: 94, Total PRs Merged: 60, Total Issues: 19, Contributed to (last year): 4</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.7642311914277;
+        stroke-dashoffset: 87.76420813687666;
       }
     }
   
